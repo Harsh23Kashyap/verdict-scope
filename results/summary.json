@@ -1,0 +1,79 @@
+{
+  "schema": "verdict-scope/summary-v1",
+  "counts": {
+    "episodes": 330,
+    "noops": 165,
+    "explanations": 16,
+    "subsets": 184
+  },
+  "engineering": {
+    "cohort_exact": true,
+    "complete_episodes": 330,
+    "integrity_error_cases": 0,
+    "pure_graph_mutations": 0,
+    "fresh_graph_mutations": 0,
+    "restore_graph_mutations": 0,
+    "pure_nonrepeatable": 0,
+    "fresh_nonrepeatable": 0,
+    "restore_nonrepeatable": 0,
+    "restore_vs_fresh_mismatches": 0,
+    "pure_vs_fresh_mismatches": 0,
+    "status": "met"
+  },
+  "native": {
+    "graph_mutation_cases": 330,
+    "changed_first_to_later_reward": 129,
+    "component_value_mutations": {
+      "data": 146,
+      "task": 0,
+      "actions": 306,
+      "user_messages": 0
+    }
+  },
+  "noops": {
+    "complete": 165,
+    "integrity_error_cases": 0,
+    "native_first_pass": 26,
+    "pure_pass": 26
+  },
+  "witness": {
+    "complete": 16,
+    "integrity_error_cases": 0,
+    "full_total_writes": 54,
+    "exact_total_writes": 44,
+    "greedy_total_writes": 44,
+    "exact_smaller_than_greedy": 0,
+    "errorful_subsets": 60,
+    "zero_write_witnesses": 0
+  },
+  "strata": [
+    {
+      "domain": "airline",
+      "agent": "gpt-4o",
+      "complete_episodes": 50,
+      "native_graph_mutations": 50,
+      "native_reward_changes": 26
+    },
+    {
+      "domain": "airline",
+      "agent": "sonnet-35-new",
+      "complete_episodes": 50,
+      "native_graph_mutations": 50,
+      "native_reward_changes": 26
+    },
+    {
+      "domain": "retail",
+      "agent": "gpt-4o",
+      "complete_episodes": 115,
+      "native_graph_mutations": 115,
+      "native_reward_changes": 42
+    },
+    {
+      "domain": "retail",
+      "agent": "sonnet-35-new",
+      "complete_episodes": 115,
+      "native_graph_mutations": 115,
+      "native_reward_changes": 35
+    }
+  ]
+}

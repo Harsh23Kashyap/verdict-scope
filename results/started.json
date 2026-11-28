@@ -1,0 +1,8 @@
+{
+  "schema": "verdict-scope/started-v1",
+  "freeze_sha256": "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+  "python": "3.11.14",
+  "pydantic": "2.12.5",
+  "python_hash_seed": "0",
+  "provider_calls_permitted": false
+}

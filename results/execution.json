@@ -1,0 +1,14 @@
+{
+  "schema": "verdict-scope/execution-v1",
+  "freeze_sha256": "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+  "source_revision": "14bf0ef52e595922d597a38f32d3e8c0dce3a8f8",
+  "shared_machine_seconds": 14231.770526334,
+  "provider_attempts": 0,
+  "artifacts": {
+    "results/started.json": "23a47a17c52608004289d7ef0e97e1a6f3ce5fe6fc29d51778896ff5fb45a276",
+    "results/cases.jsonl.gz": "1c155c0b19c27b9dc14dbb83642b47a4c32eb36e104bb75d90af13954a32b286",
+    "results/noops.jsonl.gz": "829f8b4b2b910edac8cfe6ce9e9280997149f9957ba32db7dfd4f11777779546",
+    "results/witnesses.json": "97b9a3750187acc645038100be8e8b839374dc7928501d7246aed8db0074b716",
+    "results/summary.json": "87ee4644eff403facb5770445b0a3be6346ddc7d9f55cb2b7eb92031dab57b2a"
+  }
+}
