@@ -1,0 +1,35 @@
+{
+  "schema": "verdict-scope/freeze-v1",
+  "native_revision": "14bf0ef52e595922d597a38f32d3e8c0dce3a8f8",
+  "files": {
+    "PROTOCOL.md": "9fd17018e8b709531d3cb7b5b61ac334a320ef27d914febb7be497d0a4b3b445",
+    "SOURCES.md": "3880d8231417fa1dc0861a5b45848b1bf0a0ba9b7d61737c2039fd82e58f471b",
+    "data/cases.json": "194a53db080ede7a3a889e5502c6cc770abc5dacad0a862858c00b13529097b9",
+    "data/tasks.json": "33a498057a16b71b898aebb33722609354dd146ab33185c4cfc8e65d835c01fb",
+    "requirements.lock": "176d3994fd7307809a36f50a5182e49fcf84a160eee7365759ff1379e430f2dc",
+    "results/cohort.json": "a7b75ead8ed534116e010cebf9df7c3575ead647520c24b2393dad6fe0c502c2",
+    "results/native-manifest.json": "08d1507686b41c06c33e06289ddadb835d883173cd6969ab8bcdf8a0fac5f257",
+    "scripts/acquire.py": "3bd27b08ab257714237f930bc106dbed32c4b8df72d959a2fc3ee49b2886dab5",
+    "scripts/check_results.py": "ba0a476222b6182489b6db8f2fd2d4d070d4596d7ec43b53ba399a1e67725fbf",
+    "scripts/freeze.py": "017f430a17f99cb0172835bdf6315878142a43596c3364015d33df60878cd5fc",
+    "scripts/prepare.py": "06dfbe49522edb59677659c2070fc6681d4fcb74aea9e2d753a16e951cf0747d",
+    "scripts/run.py": "88e3cf371ff15d12d8876ee7737e91dc9918e741c25885410c890784e10c773a",
+    "src/isolation.py": "99be3ac06e1de5349797c5772109e23d4e0dd8b276ca514583e54cfcc3cf9ef7",
+    "src/native.py": "b9fd65ed77d86db3ab5f003b2802196d6adc6c95c8278750788b191606225358",
+    "src/records.py": "336765cd9b304d7d5aeee2d92dda05767ccb9fd5f0bc031aea4068c62798a92e",
+    "src/study.py": "d812741b973262c010b9cd46425a56bea69bb56afe48e4c9f954d253b8a583fa",
+    "src/witness.py": "150318e461163ada9e58dcc2c9844c9f7c62ec8b743ca2dda3044022b843510c",
+    "tests/test_acquisition.py": "ae4809d35c2cb4cb104cf697e08807c0706d191d82f7c1e1f70837680db5000a",
+    "tests/test_isolation.py": "ea013aa8711edd178e6c0bfdd953e9e4391f94fb0f6e34ddce74348a6b3b8527",
+    "tests/test_native.py": "21a1ac2d81765db736fa0882106c02e9bfebd36056fb7b4f1b42c566a8a24f32",
+    "tests/test_records.py": "40fe210a360fc445a4e9e08ef248c6156bddc6926571979e380d2d47fff8e060",
+    "tests/test_study.py": "edb284269030719a3bb7aa0a47d24b3c29e12575a1ba496c3dbd6a51a2903f5a",
+    "tests/test_validation.py": "3ec1ec79fbd7fd72db7d7c5d5a305d9b3e4c5509af96850edebab150c3cbaddf",
+    "tests/test_witness.py": "f56f960927ab01660ae641af12bc3b29fce3b7a80411781853cc08072b15aa82"
+  },
+  "environment": {
+    "python": "3.11.14",
+    "pydantic": "2.12.5",
+    "python_hash_seed": "0"
+  }
+}

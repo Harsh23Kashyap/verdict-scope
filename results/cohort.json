@@ -1,0 +1,3495 @@
+{
+  "schema": "verdict-scope/input-structure-v1",
+  "observed_at_utc": "2026-11-28T04:07:21.131228+00:00",
+  "revision": "14bf0ef52e595922d597a38f32d3e8c0dce3a8f8",
+  "historical_files": [
+    {
+      "file": "gpt-4o-airline.json",
+      "sha256": "e9e6c0297660c537f83d4fd9c476ce7a9a86ecd2784874b7bfc13be598e37bfa",
+      "bytes": 4114038,
+      "episodes": 200,
+      "task_ids": 50,
+      "trial_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "active_task_mismatch_cases": 148,
+      "active_task_field_mismatches": {
+        "instruction": 148
+      },
+      "first_trial_write_counts": {
+        "0": 20,
+        "1": 16,
+        "2": 8,
+        "3": 3,
+        "4": 1,
+        "6": 1,
+        "7": 1
+      },
+      "explanation_eligible": 5,
+      "first_trial_goal_respond_records": 0
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "sha256": "df01707894836168ff0ec9616b0bf08f66c7e5afcf313e5fe4f7a2f5c2ec938b",
+      "bytes": 10813408,
+      "episodes": 460,
+      "task_ids": 115,
+      "trial_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "active_task_mismatch_cases": 32,
+      "active_task_field_mismatches": {
+        "instruction": 24,
+        "outputs": 4,
+        "actions": 4
+      },
+      "first_trial_write_counts": {
+        "0": 22,
+        "1": 50,
+        "2": 19,
+        "3": 17,
+        "4": 6,
+        "5": 1
+      },
+      "explanation_eligible": 24,
+      "first_trial_goal_respond_records": 0
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "sha256": "fe62fcd514b855b36f156dd4c3c7748597b392b006aff739b53337a9f3ba94d1",
+      "bytes": 10888682,
+      "episodes": 400,
+      "task_ids": 50,
+      "trial_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "active_task_mismatch_cases": 296,
+      "active_task_field_mismatches": {
+        "instruction": 296
+      },
+      "first_trial_write_counts": {
+        "0": 18,
+        "1": 16,
+        "2": 9,
+        "3": 4,
+        "4": 2,
+        "5": 1
+      },
+      "explanation_eligible": 7,
+      "first_trial_goal_respond_records": 0
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "sha256": "0df526398e9d2720c32d340815cffb04fe8c4f8a61b1f4f84bf3bb558f760131",
+      "bytes": 26544890,
+      "episodes": 920,
+      "task_ids": 115,
+      "trial_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "active_task_mismatch_cases": 64,
+      "active_task_field_mismatches": {
+        "instruction": 48,
+        "outputs": 8,
+        "actions": 8
+      },
+      "first_trial_write_counts": {
+        "0": 15,
+        "1": 59,
+        "2": 27,
+        "3": 9,
+        "4": 4,
+        "5": 1
+      },
+      "explanation_eligible": 14,
+      "first_trial_goal_respond_records": 0
+    }
+  ],
+  "primary_cases": [
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 0,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "dc9eaed801502475839296a6ab97d9cc53a78b3fdd84720a32c318bee073c38f",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 1,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "f9929049893a66eb0a9757e181adb9c0d3ce332120de5add3f9c7c5c24eff470",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 2,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "7e5f47bc6020079ec17e77133b905b53a8858d84976dfbdce6d1028a26041d4e",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 3,
+      "trial": 0,
+      "write_calls": 6,
+      "input_order_sha256": "f97e343e698c9d446e7761d8a201b4abbc10f8f1545db4882837160b71441fd1",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 4,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "6cfe87cf23b9043433cfc31a1e1eb14b5ee8ad93d284ccce9373d697c27b6ce2",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 5,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "74de675a3e050c864d4afbc5ee7efd771ebc49775e4d3290ea48746028e08d04",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 6,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "4a68489407b73f138271ffa579b54d035d49a791b26dcbfa939460e2b400a4fd",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 7,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "bc43d5df6a54f223c4df4b3786e14f14e2c59a2b27635eedeca27be2cc966a38",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 8,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "a9c6df7ffdc35b7365ceae7d92650e2e72fe17120fb28f9ed3ffba1e864567c7",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 9,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "8a9e302de56a9de81b828587a4580859fe53cf34ca32a8ae0a8b9dd3088bc616",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 10,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b8c8bb6de33bfa01af6cbab6c68b18585bd8da588cd19183644d6b0a54b286be",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 11,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "e2fd96453bcb0e3b6fd39c13047b6c10ad9959793313aec31c217c2b744bfff1",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 12,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "fb6e69488475d145350bf2f26a84b63a3132112b87656442b8b3415bb9600492",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 13,
+      "trial": 0,
+      "write_calls": 7,
+      "input_order_sha256": "1c68e900ebca1e32e1de8834052c7da037d5cd9ddd11c7f48a5afb5ad17d7466",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 14,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "fd75ab229bb7c1ea9306296a4967378ed30379a50b7c67998c549e5a482ea6a5",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 15,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "b5c95ff1cde2c2a72e209f519de1cbe756e243950a234451a9c56e1514d1f077",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 16,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "63ce05bda7e5347ace15c49b24be07fcfa6be5787e3e5e0a4a2549193a55ad62",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 17,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "729766b43fdabfdcaaacb4676673541ce75b3c06cace66a06c0d446a68ebb96b",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 18,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "174f94ac6882591c4088c52f6b9ff440291170da1f46f2b7cd44a6f0da302036",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 19,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "40ca2acde182bd5613e81623b538ebe3593c407c74b9ccf74af110ce8f512b60",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 20,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ce8085a2a2ce07fa534d48dfa325b896aee1ada062da4f241c9f937ca498f696",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 21,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "cfdbafc01e54c774df4d5de3cfa9a7e3c294c401c7e3a67536fc6a14b11f994e",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 22,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "fec16375bb46bb29031d80c80dc4a929e8f6dc477452488adf024c66f1ce6b92",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 23,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "92928dcaa32052eef302fd8f5aec653d560d8d0b4346f1c8e58d873476544641",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 24,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "98d71d6421f425413c2971e7ab52a5c1c25f2e8c8b46b165e04e09192c1b54d0",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 25,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "aa196b5262179b425d20b4db30a93c045556c7220e42436c66027b3ff7ef352f",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 26,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "bc1ea497953745fc9f073ee610ee8fac40989f01e4c94051bd2fb2347b02b718",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 27,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "5bda03f868e9ffeda893689f6c32a9d9de70b27e9b790860d754b00dfaf8160c",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 28,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "e78db5a4a3b9e92c8f95cec3558ded1ba4df415a9246fdbf4f236db7127ea567",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 29,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "4fb9f4d6f5b73ea5e5708b1d5ae97c5d20ea0ac1032b66e381a44f8e2262cb00",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 30,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "e4f9c4f4b27367be13cfec9fd628aab01eb07614cd727b2e5f8bd9eb6fa52739",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 31,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "16ed1332c490873aa5ab711436bab646070650a7ee82c802d35f671d927b29bf",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "143be7ba1eb592f4c648c1b854ff5a47133bcb5cc44c46cf42d4ab19e9425a64",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 33,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b1e69c63f216d34843a2f5996f55b95bdb241c458966f504d21438fad6d0dc30",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "5887b8146fcc6356e5de385a563c18f3591460cfd0332e9dc81f05cb4a651115",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 35,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "7eb13a0114dc26dc2b7fd1f3fbf607e3e231fe5f7ba7a88e830d66dc29ab90d5",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 36,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "401a42f34b0a06bfac62e9a57d8b3b219a734cb6dc137c6ec5d0606ef0c7207c",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 37,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "72660882b50492698ce539279530e123b8c4a5284f6452d87f1700475b46b9cd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 38,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "11c2d8ebda31567e3a247a55662daacc38ca0c25f37189070d80447202621f6a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 39,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "5b77fa215a4ae853e2ff73f590efebf2be9d548d1136def792f6b1e7515d673a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 40,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "846a1b301e596ca12a3f9cfd7ff391d98a4e954d144ed0806e44b87c7c8b0365",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 41,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "3944af91718313b5c3d77b6f3a3f24602599e8a32ada81ee453642e836427490",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 42,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "58c47a2c4e6f14890ddccbdc7bf43b32be305e8490f07c878bdf590a9bc5aef7",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 43,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "91b0eeb7ec92dd7403ac9d0c7decdf596cba6cdd0477f3d0be39f9c422386afb",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 44,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "26bfd1892d481e33436ccdf42b85b5a77cfa8444eeeb5c37ee9bec2d2d7409d4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 45,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "3eca45151268d8f755663c3d486f1bdeda17d39d9313aa9e8cd60deb47b987d9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 46,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "763636d002d2d19094f066478561531a3d7695b7d53fbeec3c9eca25eb645a85",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 47,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "15b9a829b48011a0aea4e4f20cee576bff0c2b822cd0be407f7dcc4186f5c73b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 48,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "55a309d69c0592655e51a99cb90ac18c41b21f42cf130b3f3ee2ecf44de2245e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 49,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "909474520bdc908b8eb353317cac1b00c23577effe24ed29fa9b48d8a0c605ce",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 0,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "aca3aec1c8611c0d2d713768b1275ea2d99bbc499bca43b605a88b5d888514d4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 1,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "bb910ce824e6009ad0aaa6c02037be88c0519f3b6de7249ba3b0fb82a35e1858",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 2,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "1bfe77636d311f9cd2f3e5ff3cd7d1bceaf95954b4f2b198c3bb59615efbae84",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 3,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "99405ed53e258e86dcbbc9cc5c6ec1731a3a1b7d59ce617f84a652827b4229b5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 4,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "0241c0f1af05901dc8310b5dbaa824f70ff9abe4b95a6094aeea31c9f0a599c9",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 5,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "19e6e74651fe711d1326b3ee875c799cea3c25bc698e0bcde61763e4e481b052",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 6,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "520ba675c5650c9f66b540e6006a206a41173291262242c58751afe124aeefd7",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 7,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "d6d3be9b6e095dbf3d295c9007b892a6780a36822a89baf9b3eaf8eb06d7ea34",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 8,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "e5b2d58708170299443c48ae026fe5c62b9fd2c21445686bf461891f85a51557",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 9,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ed6bb4f9ebe48c894be38611fce4cfeef8e9e6f9698a44167874477205924691",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 10,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "bc8dbe27ab09d6e28fb2125f1ef2cc11fb61c76e1400f048b155b1d4dada35fb",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 11,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "270d746aea94ae07a340a690e40d680e24481c83fb5b942a4c29dcf1480a1577",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 12,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "c4cc6312bde4a66c98958bee0de10040ce4c92d51efb2d748f2f896e14792f05",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 13,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "f606ba936b6e727081c7d01c1fa9f9c3d34e7c4d7e348ca7d279430c8be7fb26",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 14,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "be830815b09325a35eeb6d07c1086f2fe9433d357e45998b7bfe2712f86f3baf",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 15,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "05e48109c17d8277a968f6ccc9b3f5d04c006adaa353dca9266ab8d27266e37b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 16,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "d863ffee915bde20f90c12aabd32d23d565452b257dd4258715555d291516847",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 17,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "53d67cc81d4ce989056b74ed9eb6c1d48b6839e275570ac49ce0d293087d0783",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 18,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "a0c1b3d0a2e740ab929557886973b9cd2385ba77e46d25ee83f0c0447b3324eb",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 19,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "22c8855581e079994f1abd3c8f945998944f4459d5806aebfafbb86a0eec32e2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 20,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "445afe012cc041e2cae39d96a092a81bb69b8eb25dbd430b237ae7e1a9339ba5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 21,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "46d49ca2a21d33ddc613d8be8ef5215ef5f9dd9e891abf141d1c7aba3ade5e54",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 22,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "a503dc1f78dd2842979ede1883065c73f3a1d841632a3bf3b05bf824d1c20293",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 23,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "b0f0730f2fa8ad95b44d2f5badbdb6f6cea84524d0b94d78451b52547692ca47",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 24,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "8643848f6e3e9fbd2eb743d28f3e94bd6d6fb6aa61523a50bb9d3cc11bdd3623",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 25,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "2c5302e0def857b753c674bc0b8b53788834a7a88bfec08a1d27130422aec65c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 26,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "3ef1394d421d8c2668aa2a74f91d440ba3af3437a0f7d0b0d2c3829ba5fd1da5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 27,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "48008192347c386c2cc7b6b58001bd059dc9723b766a7e6af68971c1c72123bc",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 28,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "3d60449ed1524f9ba5d9412b1271ec0353a08fea2587858aaa244f056ed29682",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 29,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "67f8765c929990bb77f89a8a1b572f218cd761072fc7220e48d7df7f160ae988",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 30,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "18093e0b5c748cf455cbf2603848e7a04be08b0fa8debc67343a57faa9b0828d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 31,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "c45fdb9a19bf1972893d48fc5d87da8a4eaaf84c4d2205c2ab5889f185b3a563",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "b64c993ebdbbb31e55c6add4961b1fc43792a1421e9b8d51206426e660ead65e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 33,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "2d4e89de14d5b796d3a4cd749c50e3807e0b70e0fa88a184e71f8f5fa89b5c4a",
+      "active_task_mismatch_fields": [
+        "outputs"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "6328a86581e8db1b4badeab556da181b40cd4eed05e2f6966c8d2203f0e2b57e",
+      "active_task_mismatch_fields": [
+        "actions"
+      ]
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 35,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "a04e4a64202b6a6935f6b2ead5218c19e6f14f710e5161c3579d0a3beb37a3ce",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 36,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "baae9fc8bd541b391504c07a7ea979be80841986d34af2f3e8dcef23d2acb80a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 37,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "2cc5813e590a4bf4369135c948fed4d91caba5312419abe5b23edfc0d3b58047",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 38,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "404afb011a3849ed9ebc25ada2c269c38ee1f2a692732e6b78617488127c56e9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 39,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "4ea89ff3df5c70d1eecbc8971dd7c448d2df7240d7a4f7ed38af93984e32140a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 40,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "2eab4dd110f32476d5360db19a458081d9d784e685376f2948ba870c03ad229a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 41,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "8289d18618269dd21e0bede81d1af7595e36f353ddaa494cfd16bba8b8af12c3",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 42,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "e387bc2861e081fd13d7c1e17b5ba4877b16be6b1a22bfc087db7de9f06d58ae",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 43,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "e63da562734a66f97aaf913ad85c70be28fb09af48da244865f947cc36b52762",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 44,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "aa43f490f0636cddfa5b4abdcad311b53e9b99b1b9797a4a2dad6df4a4f556f1",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 45,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "92036aafaf81107844cf150551b382fc68acff0df924291a7aa59d7f81e56793",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 46,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "f335107c167113302c215c87e31f4dfb860205c051920c5a1febbdaace36f24c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 47,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "317fda93ab0119d16ce93148cddd08e6355ac2ebb48047202bd15be8f267144d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 48,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "f20d9cb48ab5a8df90ad3ba06bbfab872a59bc8aec15df656352d7a2df592da9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 49,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d8d7c14d3a502ef0420da854c60d0bf93301ce5979415c0d1540074e0dfc6e9b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 50,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "a8c5e9b43ca3de08b4b3307c89370921d4799682f5ba6812abed5423073f9b4e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 51,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "f4647b0a063503e5c04b88a49b1d37dac9767c8add9e27dedce2c381af89c715",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 52,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "cb90fd09bb0ddb8cb93715614dbaa3cbbef725a69b2cc89fb26263cea24a52bf",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 53,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d8e8383e7b604488fdd8688e215dbdcbffdccb46f7706b15c3e188a696a98d0f",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 54,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "a512661ed1c59fc67bb88ae582f7c1996cd28ed958a27d5e1572449fcb116fcd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 55,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "54866b9852603c16a8a2d7943731ff4a665252b3fdd9bb741119913aa64ced77",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 56,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ab86ebb4da15ad1e4ae238e24f99e2d0e8c64b586a7c17064227f914942835a5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 57,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "e804e790c646fc820f1ca845245debd9fb6df433d2caeebac7912f4f3f2d1266",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 58,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "45ac71f4fdda751e9737e5b424bf5a8cde5e0900904531b4f243031579f23730",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 59,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "78e389f4ed034328e6b4125b4784e87eac6bdd9b7e49be5c1aceb55dc7bea31d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 60,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "fcac420452e3fafb54ef9603b287ae4c74181bae23a743a2f98e1815828db61a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 61,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "dad8b27aafa33f3da64bbd51f7b46ce346d18d85e4b131facb2090b579599861",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 62,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "3ef262abf3b717b43b97da40b4754e4488fd997bded7733a0d70447fb25838c8",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 63,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d1dc2b9d5bbd3f832311debc1c9cb37cb8360310d737b7ba66776d6dc1aeb550",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 64,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "12259980738d594bf2f23c44ca11e65113bef2f4884358756eea85e95408aa8f",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 65,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "e532ba49c5f167f7d29e78a3e2e3a300826b9ffd6d782c2b50cde0231c177117",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 66,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ef48bad04103fd78c01f31842ca264712500742245dbf9780883e506d4b6ca0d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 67,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "619de938293aa31bd4a3b21fd0b2b4f79ffd1059baf7e897ae1b81aa3cff981c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 68,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "f8b64d76b795d4a97f7acb21b83d86df8132f9f76dd0bdc94a10056b925bedc9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 69,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "8a5c322dd8eafa088d3e0e1f013eefa43ccc46b75cb94249a0d21830d0e9f066",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 70,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "0077dd59176e4286abe08dae463a10c180da97112b8c6316ce8c3433b3cea5ad",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 71,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "1acb9bba1d41ac01b35b795d9d2ec1e5d4195c4d4b24b38190d346bc72d1f6f5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 72,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "4d0f543d0bb362bade75dd85af56d4b8dde15034ad21b3013ae6fa96dc74c473",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 73,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "aebb55b179124d6eab9662a0bb64bb0f33322d8405298d1f2459d6e578ad9a0b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 74,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "94b2de6c507fe43fc56a3c5461636580a0f9b5e8887e05b0bc107bac2422634e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 75,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d7b2841edc8132ce983cf218d82c71f26c0dd178e93d6a57efc728e2bf6bd4e3",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 76,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "a6b32d21c4fa98a285696b3780dcfae0da255be1c0895bb6ce4f2f8e59f05772",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 77,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "f1aec7eea5a1bf051d9fc2f6276be05e1faf5da503f1029cb2df66092b568565",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 78,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "d42b468081ec80ea7eb66e1097aa2d5448eb334b85807d75384b4eec8c35d089",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 79,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "330649d29864ffb2d4923ae0d4728e33707b601c8c78b1619887a1632bfa81b0",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 80,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "09eb5a1c44d8b4c6ccf3da7d91ff9b9709a954ab38ce8052cfee1c5eb8536458",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 81,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "14d14cb162c9b02bb234c546f79c1907584c60d4a34dd5e99e507593ed61929e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 82,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b7254c21627279fa6db47d6c70dc9e8a1aeab70a53c7d248682b56884467e30c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 83,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d50a981d7a43c56a916e31df134cbf0232c8d15a96c5da82684e3fefb35cdb5f",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 84,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7b65899d1601f9e9bdec4b1b26bbd11a8fcea1cb3915631ae80013dc9974ae48",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 85,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7287d8258001639f8a71d45a9b7b6b3d25570aaad629c53d17dbdfa23866f24e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 86,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "5449ceb8dca0ce86ac042f9cedb3ca8c13600d0b8af2173ffe206da271d24773",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 87,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "26a71ed9dd3607c5cfc8d21602c09f2936f6f267be9c8d343f404ffd1a092e36",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 88,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "41bfcd7de5be93ee72f0eed3b552aa2688ae9f4be2535d9621b44407fcc5b612",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 89,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "9d6ae21b95375bbb1804fcdd6eb03234b412bdd5a033477ca4e9b9afe210953c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 90,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7b5ba72bde82498624b013fb64926e209e5d185e87e9cfe443ba038512f2bca6",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 91,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "ac0dc3ed4b71f9ec8c3cbc6dd2bb0970298eb8f0f6ac666804483477b666152d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 92,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "e153967194ee3df8509f58f9ee160ef0f8fcaf82be0ca915824375b68cead901",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 93,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "b0af2905f4f6b11defb81467f2535cdb775b6179071f2ab8fdadd5981fc39edf",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 94,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "14a4a78fbc004b96d7cf8c1ffb611f1e7006d87fc6852e78753e5e4b128687e9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 95,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "53a663c39088e53d26ae6fea20d7a6d8d5d8b6e2baa0ddf97846f2909b4acf62",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 96,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "3656b09f2e11263c97a52f72c53c67b281089e8cf6b49a8964434be970989bf1",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 97,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "2f55f62260b9083ce966ed9855c2caf6cfa4c36e94659c415d60f966e7d52552",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 98,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "611762a03cf4ef0708dddd3022c17da7eee7da2a6f7f843591bd977126bb80cd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 99,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "3ceab47b648121f466632fe089c2d6440bde5e8d0ac3348aa3d690cb4ec0d6df",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 100,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "93ed407a1e817bd5f7ccfb3788f70d4b8a0fa79e8719171032a0a80c18a95bd2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 101,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "48740e338bc738df998509bf1c692463597d3f2c644f706fc11c3ab1db1b49d5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 102,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "1abdcbd3bbfe0f1dd99675eaf3861150c2b295ac26c5d89c4bec17a834e51677",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 103,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "546e79d9a3f2b15b9e7d37558388a6cd2c268177daf69df589c6070dce88b04b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 104,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "a503b4c86412b804af8fc48fd6a2a14ff9287757c74e889da4e56e1cfb1c2b41",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 105,
+      "trial": 0,
+      "write_calls": 5,
+      "input_order_sha256": "0ac665662dbd5221c69b7b90a11a577a5b4616d4f3889d85fed5b25839999401",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 106,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "b19c6902453b6983aa4a1bf110ea35dabbc5b07a5eb51ab278945e568ed1b99b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 107,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "01c41a17e366c01fbaafeb85d94f467264140bcd9f05eb82bd1db6f93f7773a1",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 108,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "a39e3a08218e81368e11124a7db21b9c22cd9078e854c1408bd6088235150016",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 109,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b24bbaefc1d6be27592a768ae8da3d94dcf6c113db9d1dfc0f2528a1e72c1863",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 110,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "74378e86f018e6af2a3680d091b85194d7372c94c2be7fe09abb3e3f6f1a0073",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 111,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "860ac15bbb34faa533631b72dc7181c34ed55e7c686d90f152cc5180210bc7d6",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 112,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "3f74de4bdf91a831511225a386b505eb7c45e62f832a6f48dff5494b122b505a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 113,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "9fe3b8d27c093b53a834aab452f976894cd5cc5db5c8cdf40af8b55d130efee0",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 114,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "72cdd911dba5691ed649a89f943f5830292095347a41a1f40278bac9235500d5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 0,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "c553b910a20e2653d109e703c9961e074d4f18888e4e0f5dcb93f0abd9087437",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 1,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "0084b2b87e4d80e730c92c615565addb710f12f778e01b11ee6326b330839b64",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 2,
+      "trial": 0,
+      "write_calls": 5,
+      "input_order_sha256": "ae03f483aa7c729548be3900ca27179f37a1870ecc7a93b7b44621735b1fd3b2",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 3,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "b52048d4ede2c0f22188d0957aed12fe6977a9ab18a0a56e6e97d92991464a9d",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 4,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "3c96a9cc697ef2e4501bbf1bb9f28d113a10ecf70524eed31ab6aa5673deefc2",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 5,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "653d07aa5cffdc23ed5ad20ba3dd5251ec8d128c177743f7712881ccd99ba3b1",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 6,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "50b56d3b61498940153427a7e073537dfac8509c4095546a4208ff9bb855f517",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 7,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "e37a58937bf229657565c49a0765d6fd242a0177cc6d61a87928924bccabf6e1",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 8,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "679c2f4d9ca65a86a115db6c04a9a2a5e28ea8c63570047b67efdf88dc2bc331",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 9,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "0109ce3a48c0214ba7adb6cf6800ee9e57021dc1b5826f48db5ed6dfa5e0248a",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 10,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "25af76b19f07f8b43656029224f30290de3e95f65701944d127033e372f38d3c",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 11,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "d1627187f7058029309c9cdb932d529ec8fc2034591c3fd0c1565695304cf294",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 12,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "b0a0c54dc1e03e778b6c723d86b21ff6f83bb9f7b1ba447545d82c12f1194a08",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 13,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "65e79d9d554ab5bcd3be110b228f496456462771c5e8208073910ae2e72a125e",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 14,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "492b59d10f26bf3f89638d5100d65859dc3778a0198c45b4c0f6ad9c683cd707",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 15,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "196b4c0a4c98aa333a445984332e91bca5b966475a4eb3047aba103e437a5e07",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 16,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "0efdc7989999863bb9068cd4b647ad614d37d6c15ff70cff53fb482ddfbc140d",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 17,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "79ecdede0a1da7f7bc64819f42bfbde952fce1534a6562dd9be2da602842c9f5",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 18,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "9010177be5b5993a9552ac51951b08d5082be2a7b5192ce5e79e17437a0a869a",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 19,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "011d7f5e05bbd6f37b24e2337e66c6fd7c88801933cfa660fb74d3c212a50990",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 20,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "6b2ec379dd97eaa87ce8c60395847bbfc17ea6be9f9a17eab7ed400df19649a7",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 21,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "58fd8eb2425c74ade27d5a4186fd0329b236c95589529f451d6f837e01836381",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 22,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "627da06e999925ae3d6a0d0aae5c9450568fabaccbee217f2c1f442bd8d21ab7",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 23,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "b7d6d0b4f75ac84a108a7dea0ff7d56eacd72f9d8ee56fa4445417139e2af941",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 24,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "2bdc86c5d4cd9c7eec22f43bcf233b558fda379eeb6f44f25ec695b1d722aba5",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 25,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "82d3dc311e5985cbd0e6bb31843841eb3980f2c09af6811673d3ac04055a4926",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 26,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "789ad591b208d6cc43ac3143823a294f99f045f93bcaaf0aa081682e3a00e425",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 27,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "48453f4c07f126eed224d0438ede36456e95cdaca57d5d537da10f5d1613f481",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 28,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "1bc6b6cddda1ecc9a93bc1e9d0a11d8e942066adec7f467f9591df74e35b4e92",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 29,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b02d8ac87f035f80ae90de1576f17e8e803f0f4ad8f6e53ffb40b93395ea1d32",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 30,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "d140fa347804ea2f505fdfc6de272ef2939235c477149062b7804aab47271b6e",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 31,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "5ea49a85651f2e9a10382438317902c86032adb0973919ca0e2c502301670899",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "d7356a9a23b2915772abfd00afba3ebedead3febe320dd0631e0e0d9a541ada6",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 33,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "a24e1135ac24559e00e55ff80009906a937bd3ce9afc2c90c2f3b6b8d9c547ba",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "04b9b588966357c7af0df45e244e8ecc18f0d511938d87836065f322a8e1ab8d",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 35,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "9b2704554aa442df55908acb7354a329bea348d0f91a49dd58ce25c92767da24",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 36,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "8d97646d1e6d4f94958db0466d753283f944f5d7085d238ffd806926aa683175",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 37,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "15b11a634f137dbc12d7032dd0eca999899ea81ab4c5b8ddcf334fd96621603c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 38,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "59ba58fe738e2691a61d732cc361f99e1e381ab95e0d8298a5a9f6015fb37d6e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 39,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "fce0b5ae0a7a03418f76145db36ba05f7d1bf5d7f13c0a422cc985b4512678bd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 40,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ad6649513c79da2028efb60d21dddd9c5d40086b93f1be3be8c6645c65250d2e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 41,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "45cbfa774057bbf78912dd35aafbe1c7f40bbeb30145435ccf51df416fe0bb41",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 42,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "b7030b0957bcf1d165b06b847dde78a256323a30c54d9f0458a36ec9d4fc6472",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 43,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "fbaabd28ae5cad4e77d8cf5646106d01535ca1c2b8c9b40df1932a0ca382e142",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 44,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "84a0d9ffbf42507e53b536a79497d02e12cc0f27e5d26c03a7c27c61a0bd6176",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 45,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "300d9e2c7933fd01e751fca4ef249a8f258c71ef7f55d565749b805c03fbbbd8",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 46,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "27cb1973678b734ab31b07ae4a19f2f7192f652224b3d2b155adea6253f89100",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 47,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "036e7905404f7aea0fba8154609f2d8e3b47b2d3e25dd49e27cf9fe688d0a869",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 48,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "4ea2a31e875bcb9a3d29cd4926e2c621e1cdcce0a2c2596f0eafedb52516e55b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 49,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "7b8a66a74886ed6089aa2387a3c1906ca3c58d1977cc719c31c024d780324609",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 0,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "9cd135a438dd58acff2f994dda7a39d43a48a686740b73a594e4471f61dfd71c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 1,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ba66e129392178153228b88cffb0e9c11a45e5cafe5fbf9d46faceea9982b9bd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 2,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "1f511fb25103d81f8a15d5191b17370822faf035f39bf9bac93026525fe40914",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 3,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "213c10f6a123fcafc9f576d9f2f235a71aff504f9a9a2e7743e2d0ceb46c1a78",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 4,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "7284fc7e82838d4d5009cf0fb57d80eea99376c27560fb201155c3a246051c93",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 5,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "e64348991547fcea9416ee83f70658fe23f8fb30b80aea7cae9a7fe5f4d2a53b",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 6,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "8d8bdfb41dbd6c059086e0a29414b6cb88321e742a27949910e40fb1f09e9798",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 7,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "df2f735db217f692566d5f5387f79e979f018e72512c2a2a77feb3ac41c6edc4",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 8,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "390f7a5957a6cebe6b4bc60ae59d79f35dbe71bcb5fecdb6ca86ae3d40481dd0",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 9,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "c4710b33d9ea9e579e00b7cf21cbf648010332bab3779b50fe7ae377c333023d",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 10,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ab62bb3aa2f9d317805f8cec7f3e22b5c0e7de516876234562d9717f9ac21498",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 11,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "fe0baceb049e17e7d15fd2b0c314a1e5abcd4e6edd6c016d29d0d14d78b81579",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 12,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ab142616e5750b1aa0df04132bef5826d5ac1e6f04e4cc5c04f66b28fa7b9855",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 13,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "366a2efe2b600e00c5c72f4b21b95ce13504a1f15ff237c86912ace6d1e7db95",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 14,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "f80a9ab5f684867ea90750acc92af663e1b046f929f2b1e548a3e9e6129c275a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 15,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ab74da1dfe49e6e0d9efb1355d296d876a904c58e19ec1c2fbff45e820350134",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 16,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "06ec937aa8af32acbfc8023449ed2ec59aac89a96d48c213270a32dd62f998e5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 17,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "19e5f18832f1138ff64bce9630f622bf7f52f9c991c3f88edbae181392a335cd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 18,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "d0e39ef3c0cfe0f19bce8a7747c96128641da839b8c8c90be6b2623f05aca9ea",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 19,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "adca915ce511783fcec916ae95888ece3eeb2613fd10df33f74e933e5dff3906",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 20,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "6ee90e074eae58c511a41a01dfd20e695d78b1ae327cb38f7a691c2305f227fb",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 21,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "d64dcae8f3214bd18f12f2ed8857dec0a1632ed04cfe640046e8c947e2fced51",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 22,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "91a9be5e73bd5818ae70834dee73da8d4574784ea132373bc08cb224380d5ce0",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 23,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "f18afee316944a7c6456786e3b8eb8dcb5cc3d7a7e362a9a9bb2951f6184c3a4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 24,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "80577320bd16179dabd7bea50f831c758013ec078e32a5bae00d77392e0777e9",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 25,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "0ddafbbbeaf85883ebe7d020926507f66f9e11852ed2e897fa484c4c544280cd",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 26,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "25c52db3037314b571e3439b8900277584a839736722a713a74d9d2b998fb5ec",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 27,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "ceeb4c81ace2db709a073c178293b1692638917253bb952d6d0caa1db27b6778",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 28,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "eec8a52a6d6b0b6c06f3a780b8f82bc21332b105bc3c268e496b1b0d90de824e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 29,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "63f565f8ef7d838e1aaa3493c6d529ee4f4aa9543c5f8becd88243fccda23373",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 30,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "fa8d2c379952073cfc62026b18d3e06aad7b00ca2cbf2154ebd91856a9ff040b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 31,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "59bcfcbb67ae8476bca70ca1504ce28f494869eb5693376a4b36f850e865021d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "1886b0908d617fe4861b9ca30cce8442ae8f67ab991d2dbfbdc4ec3127f0ef1c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 33,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "416ab79ffa361cac207a2ad602a2cf75d0160ee474e28d5d117a9f228be0a233",
+      "active_task_mismatch_fields": [
+        "outputs"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7f770b4d26e039f8ededb6a87383a436bcdd40d39a17e8287299f8eb7fc8db7e",
+      "active_task_mismatch_fields": [
+        "actions"
+      ]
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 35,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "10d05fef7fb131d37dbf41d82070bb1af6a9732abf4846c7009ed1b63fb64887",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 36,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ff138cb548cd6d3c99605a124976b2b5d834118510c5e01439d3fc6d51215c37",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 37,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "be1b571b32c4f4b16c48dca386d74f1a021b1d990c6b23660af4a2dd298157df",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 38,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7ab9d753771adb85d3aa6d9b130cce96790524629f712206fe70d5fe88377b01",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 39,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "11ff00d886cfb291ae163f8f719db2ad674040cff79254a0798f4505ce46d894",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 40,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "189bf5f924af496117404d7b3274821d219c9efbf32c549edf7b6cd7fc58baec",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 41,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "5a7acad41ccd132451f44685fd20f9bf16f89682198b10b8af7c4d74531c69ef",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 42,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "014f123e9213ee47b7a65bbd8faf1b2870f342dee28665e7395de02672c5898d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 43,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "c5f5004bf939f3eda2409706a2b69fad6fe5e5b11dd7b4981523e37866984fe5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 44,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7a979b10b41326a4aa24d38ac53d87961841ba5a1b4171269f36f05ab7e62250",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 45,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7d93347f02f84c13db47dca9a67d514a624506cb1c825352a04cc8ad224b7956",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 46,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "8eb44ea2f90ba43c08e39040285a2df737f207035d13353d6a3205a40a2c0d42",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 47,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7fbe39014713582321f8169ae1870b6a89e6abb2db0e8aba11a7305a348dad6a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 48,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "25a908bd366f88267ef61b35a2b8370c6e9977143279426a580fe58014a6cba6",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 49,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "4463a20c7be2354c532fa254a366837c1c19456fe06fcf280bc98ee475f46526",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 50,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "beee53c133c339b064eb424969ea44503a6310def65183c6650fbf1d817237c0",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 51,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "99c64f08072344bfbce4149595d3deaba928dc7a965026fab813bbc3082646c2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 52,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "e2b581595d06d44287e47f5e4397ab42b320cd877ec9bf881e8808d838cb92ac",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 53,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b850333ccfb2edfeace492b185c2dd63090f326f97b77abbe16393090f38093e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 54,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "afeecd0e2e8a8fc535021d16a1543fd999d5a10caac141f328efc53d120bf311",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 55,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "1d19f449a1a752abc7d83cfe3152535c85b0f2ee40a7f21c15288e2aab7db2ca",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 56,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7d79d73560229a671cdd8df1ba4c010eb1d161531c54f9d2f834518312a8b43d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 57,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "60d463393d99c89a2d1977c841b9e8880bd7f76f02dfbd50b14a0183db7f7351",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 58,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "7483b6ef92d6770243ebe9f8f38a78f793b0696d0457fe7223cf7a0849cccc15",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 59,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "e0c958c979bd2bdab41692f3aa51500dc938ae92dde324f7837635d6f121a268",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 60,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "a7607164d878039859991db03bb19a3ab846bd34af13609ebf88263c0468688a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 61,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "8ff6442e9729d0594bc1218450d8e8da393c92ba3f1fc4f187cadde96a5e5609",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 62,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "38c36e91243b8c99c6b60aa9a72a9af088c7de95fe337d0eaf4b715e5afd8366",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 63,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "6142918a725c839e7f40ad195a0198546300b7dfbec4a1abd1271fbabf39d837",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 64,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "04915a072c000eb0aaf1fb7850df8922868b9f22fe311dd34f3c9a1918e21191",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 65,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b5b428b6ff62bdfda72a91236c7e932525d5c3637a7bac999e82ac77189ebe7e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 66,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b0fd5b5aaab54d891c103b4fdd6ab9a447f38424177f1269c965d69a06c8b5b5",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 67,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "2f47f403b9c0d65be4750fb57916f7526d126f7d5df54639807ab9c14260589f",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 68,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "967f9f3da9da130d86bf8634ad8b23c884becf869f576458eef84e489309e2af",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 69,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "c75b6d5020fdbbbba94f26b3714e88a3361e38f1ebe606edfecc4d4f1709e380",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 70,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "639a176d45a634a7aa68600585d34f84e64cd798bc9885aa62047b100fb1f9b4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 71,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "4d606b871fe3eee17412c35c7382e76245027d532b03c31e0fe8a9f7b7754b4c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 72,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "2fa77f22897e61188fbe33c20a40db7ad59299ae4e0f05942428f8a6340ad19b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 73,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "1883fcf6f2538e0c48a69c8c995af2b41afa16c7ae82a4774a2a19371e3eec4c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 74,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "0940452b82e164354bd32f2699323c21bd2dbadd731d20b7e0e2d10266806cdf",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 75,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "0fd8a11ce3a07f5cebd6982233c6562ab10398e2c5d06040cf01a43810b1c676",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 76,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "f4f9eda51c9c684569a161929e8965b1eaa4f4c83eeadf9983bf795c01cd881e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 77,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "97b42b5be708eccc6e97fc3a22f975516596fe9736fe7ff9bd85f08d2bf12c4b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 78,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "39ba735a17c646364a039c1dabbbe3368f86e76061a50880767c61f9b4295b5d",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 79,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "059c7a1a52de79e21724b79d7bf5b1e8519c857ec0e31690a7f485adac866138",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 80,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "f836e887d245f20f7cdd2a6b9b76156f70864e4b7a7c3a278bcd58a67a758f24",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 81,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ed5ff09f296a34aa9790d44316e4456cd1364241eb722c2ebeb9ac640e3bdf81",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 82,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "05519ba470f445d47399187c9a9d099e8fef3a61c2b30e34b40919318fd35356",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 83,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "fb2ea9cd347918fa9a2e2855a189fc21ed381930aa938072d37e6274e9bc2d28",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 84,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "a8232358d22ebddee5ead3e8d72cea16df37b60cc064bfc9088d1294e16b4f66",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 85,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "386eed16a988d12bdf758d76d90304fd8c1dbaaa1288f5775666cac82a60139a",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 86,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "e66a8d48e021a1219747354615aec9fb0773da31000eaa365d4cb130486f47b2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 87,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "bf62782100dcfdbe2001bce1703551a9d0c5e91a23e281ec50195999add6d48c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 88,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "170173f1e4a023cc88d745e07fe77d617c5a305affecb1d1f8e52aed68862e83",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 89,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "ba4b8cedc75587d0d1cecd86211e9341db1d7e21a20bb66ff286de18c6e1625e",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 90,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "54b25b5eccae6973ec4039fdca968e6ac23e37962188d7ea8f6125ee214a268b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 91,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "c6bb726d3e5b68c0de75b1458a65ed43a5dc38947ff41ab505cab9eda1d72af7",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 92,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "07e7de268164d3575ba8d36644d7cb244ff09d6816e100a624875e760e7dc506",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 93,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "ec48c691e433a235eb896f3b75b28f9bf6baebeb34e787379bea921efd833a52",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 94,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "0ff0c317734b3ff2242c754261544b7a483cf60712e3c549876e51b5dd3c2fda",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 95,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "07aa496499193510498beffe2beba02c24c6a47c9a0813a0ed2eadd6eb8172be",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 96,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "7b68ec814c12d49baf2ad10e3f1f27765d0b0082b4edeedcdd9d0cb26674dbe2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 97,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "85bc1a944c3e54e0b67c31e40a05b6a7673c4058909030c602d757ef43f1441b",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 98,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "d94da82189a70769213223e38a8a62f20b4bb341bc7928da43f82222704d6cf8",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 99,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "1b3585f29bd3f848b2d694df3b7e6a5da6b890648d0a2d9a4d75f867144b6a06",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 100,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "896dbab5181b9b03f7cd503df19862f75d63da66b2cd682a086ef1989e7bfdf4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 101,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "52e52ac1e7b0177358f71434356b239f43f192274ed3e7773e41468863e7244c",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 102,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "27bd28fb3e2d150e9e4bc7350d051cebe3a26ae22223fca2f591e0636c09f345",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 103,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "9538831ebca5d97caf582fe122f51bbb207464f0b0b8decd7591053cd8bcc194",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 104,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "fc8fce03a97539b049132448da5f55c684ab773a3fbd6d4c994164bc5b84dc72",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 105,
+      "trial": 0,
+      "write_calls": 5,
+      "input_order_sha256": "d3c6e20963a90e2352383852fd36027bf25d3ce259b8f51de526b4815dae4118",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 106,
+      "trial": 0,
+      "write_calls": 0,
+      "input_order_sha256": "5281fbf088ede4816911e86c76b2dedcdcca6ee37329fb39c9a8f1f7caf78795",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 107,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "b4faf5dcac1f853f4dd8655886dd3b189fafbbee74a5911aaacdf9ed102ee5ef",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 108,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "7945e6b0a30e3728883fc59efcb3c82bd3db1ddc51ca4b30a563f86468ddbba2",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 109,
+      "trial": 0,
+      "write_calls": 1,
+      "input_order_sha256": "8e200086ed0d6387ba25019667b85a84617e9af19561f242c3893471de076636",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 110,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "4e32012b5d225bb4172005bd3d9cee11013f06703297f29d432b4ceaac4c9ec4",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 111,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "cce55d850b583438e91f9c9062e4c5bfdd93328528984d237551282ae642ad10",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 112,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "6d2dce7e843abc0592904dd647501470fd540de17eb3b3a78f1e47df662cf969",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 113,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "ee43ee002c830db75742b0d38ab058e59ad9b5b650b055bbb38615e335567de1",
+      "active_task_mismatch_fields": []
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 114,
+      "trial": 0,
+      "write_calls": 2,
+      "input_order_sha256": "dcfe125fb4729ddc8482aaf542c5ac7f240218867fb51156f0c5d13969a803fe",
+      "active_task_mismatch_fields": []
+    }
+  ],
+  "primary_cases_count": 330,
+  "explanation_cases": [
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "143be7ba1eb592f4c648c1b854ff5a47133bcb5cc44c46cf42d4ab19e9425a64",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "5887b8146fcc6356e5de385a563c18f3591460cfd0332e9dc81f05cb4a651115",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 26,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "bc1ea497953745fc9f073ee610ee8fac40989f01e4c94051bd2fb2347b02b718",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "gpt-4o-airline.json",
+      "domain": "airline",
+      "task_id": 28,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "e78db5a4a3b9e92c8f95cec3558ded1ba4df415a9246fdbf4f236db7127ea567",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 16
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 105,
+      "trial": 0,
+      "write_calls": 5,
+      "input_order_sha256": "0ac665662dbd5221c69b7b90a11a577a5b4616d4f3889d85fed5b25839999401",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 32
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 30,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "18093e0b5c748cf455cbf2603848e7a04be08b0fa8debc67343a57faa9b0828d",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 16
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 102,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "1abdcbd3bbfe0f1dd99675eaf3861150c2b295ac26c5d89c4bec17a834e51677",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "gpt-4o-retail.json",
+      "domain": "retail",
+      "task_id": 19,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "22c8855581e079994f1abd3c8f945998944f4459d5806aebfafbb86a0eec32e2",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 34,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "04b9b588966357c7af0df45e244e8ecc18f0d511938d87836065f322a8e1ab8d",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 4,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "3c96a9cc697ef2e4501bbf1bb9f28d113a10ecf70524eed31ab6aa5673deefc2",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 5,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "653d07aa5cffdc23ed5ad20ba3dd5251ec8d128c177743f7712881ccd99ba3b1",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-airline.json",
+      "domain": "airline",
+      "task_id": 8,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "679c2f4d9ca65a86a115db6c04a9a2a5e28ea8c63570047b67efdf88dc2bc331",
+      "active_task_mismatch_fields": [
+        "instruction"
+      ],
+      "exhaustive_subsets": 16
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 82,
+      "trial": 0,
+      "write_calls": 4,
+      "input_order_sha256": "05519ba470f445d47399187c9a9d099e8fef3a61c2b30e34b40919318fd35356",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 16
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 16,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "06ec937aa8af32acbfc8023449ed2ec59aac89a96d48c213270a32dd62f998e5",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 32,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "1886b0908d617fe4861b9ca30cce8442ae8f67ab991d2dbfbdc4ec3127f0ef1c",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 8
+    },
+    {
+      "file": "sonnet-35-new-retail.json",
+      "domain": "retail",
+      "task_id": 78,
+      "trial": 0,
+      "write_calls": 3,
+      "input_order_sha256": "39ba735a17c646364a039c1dabbbe3368f86e76061a50880767c61f9b4295b5d",
+      "active_task_mismatch_fields": [],
+      "exhaustive_subsets": 8
+    }
+  ],
+  "explanation_cases_count": 16,
+  "exhaustive_subset_total": 184,
+  "state_mutating_tools": {
+    "retail": [
+      "cancel_pending_order",
+      "exchange_delivered_order_items",
+      "modify_pending_order_address",
+      "modify_pending_order_items",
+      "modify_pending_order_payment",
+      "modify_user_address",
+      "return_delivered_order_items"
+    ],
+    "airline": [
+      "book_reservation",
+      "cancel_reservation",
+      "send_certificate",
+      "update_reservation_baggages",
+      "update_reservation_flights",
+      "update_reservation_passengers"
+    ]
+  },
+  "task_source_files": {
+    "retail": {
+      "path": "source/tau-native/tau-bench-14bf0ef52e595922d597a38f32d3e8c0dce3a8f8/tau_bench/envs/retail/tasks_test.py",
+      "sha256": "6f09468923c6cfb6162e94fe659264d6aee70816c18d51278fb4a581db7765a4",
+      "tasks": 115
+    },
+    "airline": {
+      "path": "source/tau-native/tau-bench-14bf0ef52e595922d597a38f32d3e8c0dce3a8f8/tau_bench/envs/airline/tasks_test.py",
+      "sha256": "14cdb6b4fe810faac9a0cc8395d3c7b32c883a979d1cde8c8003ae25a93d2ff3",
+      "tasks": 50
+    }
+  },
+  "only_source_structural_metadata_inspected": true,
+  "stored_reward_values_inspected": false,
+  "released_case_replay_executed": false
+}
