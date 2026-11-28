@@ -8,7 +8,7 @@ import sys
 import unittest
 
 from scripts import check_results as original
-from scripts import check_results_observations as amended
+from validation_addon import check_results_observations as amended
 from tests.test_validation import complete_fixture
 
 
@@ -32,12 +32,21 @@ def authored_grade(value, arm="native"):
 
 
 class ObservationCorrectionTests(unittest.TestCase):
+    def test_original_fileset_guard_still_checks_exact_24_files(self):
+        frozen, freeze_sha = original.verify_freeze(ROOT)
+        self.assertEqual(len(frozen["files"]), 24)
+        self.assertEqual(
+            freeze_sha,
+            "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+        )
+        self.assertEqual(amended.verify_freeze(ROOT), (frozen, freeze_sha))
+
     def test_only_approved_predicate_differs(self):
         raw = (ROOT / "scripts/check_results.py").read_bytes()
         self.assertEqual(hashlib.sha256(raw).hexdigest(), ORIGINAL_SHA)
         self.assertEqual(raw.decode().count(OLD), 1)
         self.assertEqual(
-            (ROOT / "scripts/check_results_observations.py").read_text(),
+            (ROOT / "validation_addon/check_results_observations.py").read_text(),
             raw.decode().replace(OLD, NEW),
         )
 
