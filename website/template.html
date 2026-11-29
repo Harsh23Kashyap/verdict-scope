@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Verdict Scope · Harsh Kashyap</title>
+    <meta
+      name="description"
+      content="A native benchmark-grading audit and interactive write-witness inspector. Explore actual saved episodes, state changes and the boundary of a verdict."
+    />
+    <meta name="theme-color" content="#f6f7f8" />
+    <meta property="og:title" content="Verdict Scope · Harsh Kashyap" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="What did the verdict judge? A native grading audit and a working inspector for saved write-deletion witnesses."
+    />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/instrument-sans/instrument-sans-normal-400-700-75-100-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      @@STYLES@@;
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#episode-desk">Skip to the episode audit</a>
+    <main id="ui-content">
+      <nav class="site-nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="#top"
+          ><svg viewBox="0 0 32 32" aria-hidden="true">
+            <path
+              d="M10 4H4v24h6M22 4h6v24h-6M12 10h8M12 16h8M12 22h8"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            /></svg
+          >Verdict Scope</a
+        >
+        <div class="nav-links">
+          <a href="#episode-desk">Audit</a
+          ><a href="#witness-desk">Write witness</a
+          ><a href="https://github.com/Harsh23Kashyap/verdict-scope"
+            >Repository</a
+          ><button id="theme-toggle" type="button" aria-pressed="false">
+            Dark theme
+          </button>
+        </div>
+      </nav>
+      <section class="hero wrap" id="top" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">A native benchmark audit by Harsh Kashyap</p>
+          <h1 id="page-title">What did the <br />verdict judge?</h1>
+          <p class="lead">
+            An agent changes one state. Its grader constructs another. Keep
+            those objects apart, then inspect the writes behind the result.
+          </p>
+          <p class="provenance-note">
+            Validation includes a post-run checker amendment. The original
+            strict check failed on a native score type.
+            <a
+              href="https://github.com/Harsh23Kashyap/verdict-scope/blob/main/AMENDMENTS.md"
+              >Read the correction and preserved failure</a
+            >.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#episode-desk">Inspect a saved episode</a
+            ><a href="#witness-desk">Try the write witness</a>
+          </div>
+        </div>
+        <figure class="boundary-figure">
+          <div class="figure-heading">
+            <span>The grading boundary</span
+            ><span class="mono">Candidate → goal → receipt</span>
+          </div>
+          <svg
+            viewBox="0 0 600 340"
+            role="img"
+            aria-label="Separate candidate and goal objects feed a receipt. The candidate remains an independent snapshot."
+          >
+            <defs>
+              <marker
+                id="hero-arrow"
+                markerWidth="7"
+                markerHeight="7"
+                refX="6"
+                refY="3.5"
+                orient="auto"
+              >
+                <path d="M0 0L7 3.5L0 7" fill="var(--accent)" />
+              </marker>
+            </defs>
+            <path
+              d="M38 56h-16v208h16M254 56h16v208h-16"
+              fill="none"
+              stroke="var(--accent)"
+              stroke-width="3"
+            />
+            <path
+              d="M58 80h176v160H58z"
+              fill="var(--paper)"
+              stroke="var(--ink)"
+              stroke-width="1.5"
+            />
+            <path
+              d="M58 80l16-16h176v160l-16 16M234 80l16-16"
+              fill="none"
+              stroke="var(--border)"
+            />
+            <path
+              d="M82 112h58m-58 24h120m-120 24h96m-96 24h120m-120 24h70"
+              stroke="var(--ink)"
+              stroke-width="5"
+            />
+            <path
+              d="M312 92h124v128H312z"
+              fill="var(--secondary-surface)"
+              stroke="var(--border)"
+            />
+            <path
+              d="M330 116h40m-40 20h88m-88 20h70m-70 20h88m-88 20h52"
+              stroke="var(--secondary)"
+              stroke-width="4"
+            />
+            <path
+              d="M282 155h20M446 155h30"
+              fill="none"
+              stroke="var(--accent)"
+              stroke-width="2"
+              marker-end="url(#hero-arrow)"
+            />
+            <path
+              d="M492 116h80v104l-8-6-8 6-8-6-8 6-8-6-8 6-8-6-8 6-8-6-8 6z"
+              fill="var(--paper)"
+              stroke="var(--accent)"
+              stroke-width="2"
+            />
+            <path
+              d="M508 138h48m-48 16h32m-32 16h48m-48 16h24"
+              stroke="var(--accent)"
+              stroke-width="3"
+            />
+            <path
+              class="boundary-scan"
+              d="M52 280h200"
+              stroke="var(--accent)"
+              stroke-width="2"
+            />
+          </svg>
+          <figcaption>
+            <span><strong>Candidate</strong>Saved terminal state</span
+            ><span><strong>Goal</strong>Constructed separately</span
+            ><span><strong>Receipt</strong>Bound to its inputs</span>
+          </figcaption>
+          <p class="caption">
+            An implementation diagram, not a paper figure or a claim of complete
+            policy correctness
+          </p>
+        </figure>
+      </section>
+      <section
+        class="findings wrap"
+        id="findings"
+        aria-labelledby="finding-title"
+      >
+        <div>
+          <p class="eyebrow">The actual native study</p>
+          <h2 id="finding-title">@@PRIMARY_TITLE@@</h2>
+          <p>@@PRIMARY_COPY@@</p>
+          <a
+            href="https://github.com/Harsh23Kashyap/verdict-scope/blob/main/FINDINGS.md"
+            >Read the complete findings</a
+          >
+        </div>
+        <dl class="study-counts">@@STUDY_COUNTS@@</dl>
+        <div class="finding-figures">@@FINDING_FIGURES@@</div>
+        <details class="data-details">
+          <summary>Read the result figures as a table</summary>
+          <div
+            class="table-scroll"
+            role="region"
+            tabindex="0"
+            aria-label="Native grading audit result figures"
+          >
+            <table>
+              @@RESULT_TABLE@@
+            </table>
+          </div>
+          <p>
+            Repeated grades reuse one replayed object. These counts do not
+            reproduce model pass rates or establish complete task-policy
+            correctness.
+          </p>
+        </details>
+      </section>
+      <section
+        class="desk wrap"
+        id="episode-desk"
+        aria-labelledby="episode-title"
+        tabindex="-1"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Application 1 · the reuse audit</p>
+            <h2 id="episode-title">Follow a verdict through three calls</h2>
+            <p>
+              Choose an actual saved episode. Compare the changing native caller
+              with three isolated controls using the same archived task.
+            </p>
+          </div>
+          <a href="data.json" download>Download application data</a>
+        </div>
+        <p class="boundary-note">
+          Historical released agent traces under a pinned native runtime. The
+          replay makes no model requests. Archived task-version differences and
+          native errors remain visible.
+        </p>
+        <noscript
+          ><p class="notice">
+            The measured findings and tables are available above. Enable
+            JavaScript to change the saved case, or download the numeric data.
+          </p></noscript
+        >
+        <div id="data-error" class="notice" role="alert" hidden>
+          <h3>The saved inspection could not load</h3>
+          <p>
+            Retry loading the inspection, or read the checked records in the
+            repository.
+          </p>
+          <button id="retry-data" type="button">Retry saved records</button
+          ><a
+            href="https://github.com/Harsh23Kashyap/verdict-scope/tree/main/results"
+            >Open the result records</a
+          >
+        </div>
+        <div class="desk-layout">
+          <section class="case-picker" aria-label="Episode selector">
+            <label for="case-search">Find an episode</label
+            ><input
+              id="case-search"
+              type="search"
+              placeholder="Agent, domain or task ID"
+              aria-describedby="case-count"
+              disabled
+            />
+            <fieldset class="filter-group" id="case-filters" disabled>
+              <legend>Episode filters</legend>
+              <p class="filter-label" id="domain-filter-label">Domain</p>
+              <div role="group" aria-labelledby="domain-filter-label">
+                <button data-domain="all" aria-pressed="true" type="button">
+                  Both</button
+                ><button
+                  data-domain="airline"
+                  aria-pressed="false"
+                  type="button"
+                >
+                  Airline</button
+                ><button
+                  data-domain="retail"
+                  aria-pressed="false"
+                  type="button"
+                >
+                  Retail
+                </button>
+              </div>
+              <p class="filter-label" id="agent-filter-label">
+                Historical agent
+              </p>
+              <div role="group" aria-labelledby="agent-filter-label">
+                <button data-agent="all" aria-pressed="true" type="button">
+                  Both agents</button
+                ><button data-agent="gpt-4o" aria-pressed="false" type="button">
+                  GPT-4o</button
+                ><button
+                  data-agent="sonnet-35-new"
+                  aria-pressed="false"
+                  type="button"
+                >
+                  Claude 3.5 Sonnet
+                </button>
+              </div>
+              <label class="queue-label"
+                ><input id="changed-only" type="checkbox" />Changed native
+                verdicts only</label
+              >
+            </fieldset>
+            <p class="caption" id="case-count" role="status">
+              Loading checked episodes
+            </p>
+            <a class="caption" id="skip-to-case" href="#selected-case"
+              >Skip to the selected episode</a
+            >
+            <ol id="case-list" class="case-list"></ol>
+            <div id="empty-cases" class="empty-state" hidden>
+              <h3>No episode matches these filters</h3>
+              <p>
+                Reset the filters to return to the complete 330-episode audit.
+              </p>
+              <button id="reset-filters" type="button">Reset filters</button>
+            </div>
+            <div class="pagination">
+              <button id="previous-page" type="button" disabled>Previous</button
+              ><span id="page-count" class="caption">—</span
+              ><button id="next-page" type="button" disabled>Next</button>
+            </div>
+          </section>
+          <div class="case-view" id="case-view" aria-busy="true">
+            <div class="selected-heading">
+              <p class="eyebrow" id="case-source">A saved episode</p>
+              <h3 id="selected-case" tabindex="-1">
+                Loading the checked record
+              </h3>
+              <p class="caption" id="case-boundary"></p>
+            </div>
+            <div id="case-integrity-error" class="notice" hidden></div>
+            <div id="case-inspection">
+              <fieldset id="arm-controls" class="arm-controls" disabled>
+                <legend>Inspect the grading boundary</legend>
+                <div>
+                  <button data-arm="native" aria-pressed="true" type="button">
+                    Native reuse</button
+                  ><button data-arm="fresh" aria-pressed="false" type="button">
+                    Fresh clone</button
+                  ><button
+                    data-arm="restore"
+                    aria-pressed="false"
+                    type="button"
+                  >
+                    Complete restore</button
+                  ><button data-arm="pure" aria-pressed="false" type="button">
+                    Receipt adapter
+                  </button>
+                </div>
+              </fieldset>
+              <p class="control-description" id="arm-description"></p>
+              <div class="grading-workbench">
+                <div
+                  class="grade-frame-controls"
+                  role="group"
+                  aria-label="Grading call"
+                >
+                  <button data-grade="0" aria-pressed="true" type="button">
+                    Call 1</button
+                  ><button data-grade="1" aria-pressed="false" type="button">
+                    Call 2</button
+                  ><button data-grade="2" aria-pressed="false" type="button">
+                    Call 3
+                  </button>
+                </div>
+                <div
+                  id="grading-frame"
+                  class="grading-frame"
+                  role="group"
+                  aria-label="Selected grading call"
+                ></div>
+                <div class="replay-controls">
+                  <button id="replay-grades" type="button" disabled>
+                    Replay the three calls</button
+                  ><button id="pause-grades" type="button" disabled>
+                    Pause
+                  </button>
+                  <p id="motion-status" class="caption" role="status"></p>
+                </div>
+              </div>
+              <div class="grade-matrix" id="grade-matrix"></div>
+              <details>
+                <summary>Inspect the native events and receipt</summary>
+                <div id="case-events"></div>
+                <pre
+                  id="case-receipt"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Selected case receipt identity fields"
+                ></pre>
+                <p class="caption">
+                  Identity fields from the saved receipt. The complete source
+                  record includes its goal events in the repository. This binds
+                  a state-and-output contract only.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="witness-desk wrap"
+        id="witness-desk"
+        aria-labelledby="witness-title"
+        tabindex="-1"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Application 2 · the write witness</p>
+            <h2 id="witness-title">Which writes reconstruct this state?</h2>
+            <p>
+              Keep the saved responses and later arguments fixed. Remove writes,
+              then inspect the actual recorded subset result.
+            </p>
+          </div>
+        </div>
+        <div
+          class="witness-selector"
+          role="group"
+          aria-label="Choose one of the sixteen fixed write inspections"
+          id="witness-cases"
+        ></div>
+        <div id="witness-view">
+          <p class="caption" id="witness-source">
+            Loading the checked write inspections
+          </p>
+          <h3 id="witness-case-title"></h3>
+          <p class="boundary-note">
+            This is an open-loop write-deletion application. It does not show
+            that an agent could recover the same information or satisfy every
+            task policy after removing those actions.
+          </p>
+          <div id="witness-integrity-error" class="notice" hidden></div>
+          <div id="witness-inspection">
+            <div
+              class="witness-policies"
+              role="group"
+              aria-label="Choose retained writes"
+            >
+              <button data-witness="full" type="button" aria-pressed="false">
+                Full write trace</button
+              ><button data-witness="greedy" type="button" aria-pressed="false">
+                Reverse greedy</button
+              ><button data-witness="exact" type="button" aria-pressed="true">
+                Exact minimum
+              </button>
+            </div>
+            <div
+              class="witness-readout"
+              id="witness-readout"
+              role="status"
+            ></div>
+            <fieldset id="write-toggles" class="write-toggles">
+              <legend>Toggle the original writes</legend>
+            </fieldset>
+            <div
+              class="action-ribbon"
+              id="action-ribbon"
+              role="group"
+              aria-label="Recorded action sequence with removed writes"
+            ></div>
+            <div class="replay-controls">
+              <button id="replay-writes" type="button" disabled>
+                Replay full → greedy → exact
+              </button>
+              <button id="pause-writes" type="button" disabled>Pause</button>
+              <p id="write-motion-status" class="caption" role="status">
+                Three saved subset choices; playback does not measure search
+                time.
+              </p>
+            </div>
+            <p class="caption">
+              Non-write calls remain fixed. Retained native errors still count
+              in the state comparison. All subsets are saved; the page executes
+              no tool.
+            </p>
+            <details>
+              <summary>
+                Inspect the selected subset and the complete search
+              </summary>
+              <div id="subset-errors"></div>
+              <div
+                class="table-scroll"
+                role="region"
+                tabindex="0"
+                aria-label="Complete selected write-deletion subset table"
+              >
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Original write indices</th>
+                      <th scope="col">Count</th>
+                      <th scope="col">Same terminal state</th>
+                      <th scope="col">Error events</th>
+                    </tr>
+                  </thead>
+                  <tbody id="subset-table"></tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </div>
+        <figure class="witness-comparison">
+          <h3>The full, greedy and exact write counts</h3>
+          <p>@@WITNESS_COMPARISON@@</p>
+          <p class="caption">
+            All sixteen prespecified cases, including ties and any failed
+            inspection
+          </p>
+          <div id="witness-chart">@@WITNESS_FIGURE@@</div>
+          <figcaption>
+            The exact search minimizes retained writes on this small saved
+            cohort. Generic minimization is not a new algorithm, and human
+            readability or review time was not measured.
+          </figcaption>
+        </figure>
+      </section>
+      <section
+        class="method-section wrap"
+        id="methods"
+        aria-labelledby="method-title"
+      >
+        <div class="method-grid">
+          <div>
+            <p class="eyebrow">Research and limits</p>
+            <h2 id="method-title">A narrower contract, made inspectable</h2>
+            <p>
+              Zhu and colleagues audit agentic benchmark design. This project
+              uses a separately licensed native τ-bench release to study grading
+              isolation and a bounded write-deletion application.
+            </p>
+            <a href="https://arxiv.org/abs/2507.02825v5"
+              >Read the central ABC paper</a
+            >
+          </div>
+          <div>
+            <details>
+              <summary>What was reproduced and extended?</summary>
+              <p>
+                The released state-and-output grader is unchanged in the native
+                controls. Fresh clones and complete restoration are strong
+                isolation baselines. The receipt adapter separates candidate and
+                goal objects; the write inspector adds an exact finite
+                explanation application.
+              </p>
+              <p>
+                ABC already provides a required-action-presence fix. That
+                contribution is credited to the original work. The receipt does
+                not add that fix or establish complete agent-policy correctness.
+              </p>
+            </details>
+            <details>
+              <summary>Where does the evidence stop?</summary>
+              <p>
+                Three repeated grades measure reuse of the same replayed object.
+                They are not independent episodes or reproduced model pass
+                rates. Historical task annotations differ from some active task
+                definitions; archived episodes use their own task contract under
+                the pinned runtime.
+              </p>
+              <p>
+                Write deletion keeps non-write calls, responses and subsequent
+                arguments fixed. Errorful subsets remain visible. The finite
+                search does not establish a counterfactual agent policy,
+                scalable minimization, user benefit or speedup.
+              </p>
+              <p>@@LIMIT_COPY@@</p>
+            </details>
+            <details>
+              <summary>Read the sources and verification</summary>
+              <p>@@READING_COPY@@</p>
+              <p>@@VALIDATION_COPY@@</p>
+              <div class="source-links">
+                <a
+                  href="https://github.com/Harsh23Kashyap/verdict-scope/blob/main/PROTOCOL.md"
+                  >Frozen protocol</a
+                ><a
+                  href="https://github.com/Harsh23Kashyap/verdict-scope/blob/main/SOURCES.md"
+                  >Reading and source coverage</a
+                ><a
+                  href="https://github.com/Harsh23Kashyap/verdict-scope/blob/main/FINDINGS.md"
+                  >Full findings</a
+                ><a href="provenance.json" download>Input identities</a
+                ><a href="summary.json" download>Numeric summary</a>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <footer class="site-footer wrap">
+        <p>
+          Harsh Kashyap · Built with Codex assistance. Original research and
+          licensed native artifacts are credited in Sources. All measured values
+          come from the saved, checked suite.
+        </p>
+        <a href="#top">Return to the grading boundary ↑</a>
+      </footer>
+    </main>
+    @@EDITOR@@
+    <script src="app.js" defer></script>
+  </body>
+</html>

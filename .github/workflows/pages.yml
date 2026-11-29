@@ -1,0 +1,72 @@
+name: Check the native evidence and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+    env:
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11.14"
+          cache: pip
+          cache-dependency-path: |
+            requirements.lock
+            requirements-ci.txt
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+      - run: python -m pip install -r requirements-ci.txt
+      - name: Acquire the licensed native source at its exact identities
+        run: python -m scripts.acquire
+      - name: Test authored isolation, native API and corruption fixtures
+        run: python -m unittest discover -s tests -v
+      - name: Check the explicit amendment and application provenance gates
+        run: python -m unittest validation_addon.test_validation_observations website.test_amended_provenance website.test_projection -v
+      - run: python -m ruff check src scripts tests validation_addon website/build.py website/amended_provenance.py website/test_amended_provenance.py website/check_markup.py website/check_projection.py website/test_projection.py
+      - name: Independently reconstruct source and recount saved records
+        run: python -m validation_addon.check_results_observations --output analysis/ci-validation-observations.json
+      - name: Build from the full local native validation
+        run: python website/build.py
+      - name: Compare every projected grade and subset with its source record
+        run: python -m website.check_projection > analysis/ci-application-validation.json
+      - name: Verify application bindings and font-loading regressions
+        run: python website/check_markup.py --selftest
+      - name: Check authored same-page retry and in-flight deduplication
+        run: node website/check_loader.cjs
+      - name: Preserve the scientific inputs and released native attestation
+        run: git diff --exit-code -- results data src scripts tests PROTOCOL.md SOURCES.md requirements.lock
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: website/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
