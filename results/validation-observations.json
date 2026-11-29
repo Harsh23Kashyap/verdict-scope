@@ -1,0 +1,32 @@
+{
+  "schema": "verdict-scope/independent-validation-v1",
+  "passed": true,
+  "source_reconstructed": true,
+  "native_recomputed": true,
+  "freeze_sha256": "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+  "checker_sha256": "5cc9939d57679a0b6fac2138fb609602331b45bcbf93751ec902fefed6eecc86",
+  "artifact_sha256": {
+    "results/freeze.json": "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+    "data/cases.json": "194a53db080ede7a3a889e5502c6cc770abc5dacad0a862858c00b13529097b9",
+    "data/tasks.json": "33a498057a16b71b898aebb33722609354dd146ab33185c4cfc8e65d835c01fb",
+    "results/cohort.json": "a7b75ead8ed534116e010cebf9df7c3575ead647520c24b2393dad6fe0c502c2",
+    "results/native-manifest.json": "08d1507686b41c06c33e06289ddadb835d883173cd6969ab8bcdf8a0fac5f257",
+    "results/cases.jsonl.gz": "1c155c0b19c27b9dc14dbb83642b47a4c32eb36e104bb75d90af13954a32b286",
+    "results/noops.jsonl.gz": "829f8b4b2b910edac8cfe6ce9e9280997149f9957ba32db7dfd4f11777779546",
+    "results/witnesses.json": "97b9a3750187acc645038100be8e8b839374dc7928501d7246aed8db0074b716",
+    "results/summary.json": "87ee4644eff403facb5770445b0a3be6346ddc7d9f55cb2b7eb92031dab57b2a",
+    "results/started.json": "23a47a17c52608004289d7ef0e97e1a6f3ce5fe6fc29d51778896ff5fb45a276",
+    "results/execution.json": "ab997d9744ffe2771fa22b9e390afd6cb040134591efbeed2e3eeb7dcac18f8b"
+  },
+  "counts": {
+    "episodes": 330,
+    "noops": 165,
+    "explanations": 16,
+    "subsets_checked": 184
+  },
+  "engineering_status": "met",
+  "limitations": [
+    "Outside-alias restoration is covered by separate authored fixtures; public component hashes alone do not prove alias identity"
+  ],
+  "native_oracle_scope": "Direct native tool/grader bodies; restore results checked against an equivalent fresh isolated native oracle, with original caller observed unchanged"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "verdict-scope/completed-amended-validation-v1",
+  "checked_at_utc": "2026-11-29T10:47:04.248906+00:00",
+  "state": "complete fresh native replay passed under explicitly post-run one-predicate correction",
+  "original_strict_validation_failed": true,
+  "original_strict_validation_retrospectively_passed": false,
+  "original_scientific_input_commit": "190ad2e5680f8230fedf162d61b41e2a304806bc",
+  "sealed_addon_commit": "2462ce0265302f8659186b29a7933e6bdc81ddfa",
+  "original_scientific_files_current_and_committed_unchanged": 24,
+  "one_predicate_source_delta_verified": true,
+  "freeze_sha256": "0ca0acdb6e25a7aa40b78bdbc39a8f34f7ed2f37a6bf63de576c5bb98925c785",
+  "amendment": {
+    "post_run_checker_amendment": true,
+    "original_strict_validation_failed": true,
+    "amendment_seal_sha256": "2026763e63b6b0f5aa1b66161f49db6e7cf8afecee0fb709899304480950c303",
+    "amendment_sha256": "455cc8c90f61d1cfda686d40d5f80c1b3c601a6e067440d92c3e14ea6cefc49f",
+    "original_checker_sha256": "ba0a476222b6182489b6db8f2fd2d4d070d4596d7ec43b53ba399a1e67725fbf",
+    "addon_sha256": "5cc9939d57679a0b6fac2138fb609602331b45bcbf93751ec902fefed6eecc86",
+    "original_failure_log_sha256": "78798b8d5676d47d662c1d4cdec3be72e24e785de97a50a1d18f945d0613857e"
+  },
+  "completed_native_report_sha256": "0d000549fe6c5b80d239ef670027e6ec0118510d12bcf23441b427729a9512de",
+  "counts": {
+    "episodes": 330,
+    "noops": 165,
+    "explanations": 16,
+    "subsets_checked": 184
+  },
+  "engineering_status": "met",
+  "producer_provider_attempts": 0,
+  "native_replay_started_at_utc": "2026-11-29T06:49:27.594352+00:00",
+  "native_replay_finished_at_utc": "2026-11-29T10:45:50.970810+00:00",
+  "complete_replay_exit_code": 0,
+  "prior_attempts": [
+    {
+      "attempt": "original frozen checker",
+      "status": "strict type expectation failed before fresh native replay",
+      "log_sha256": "78798b8d5676d47d662c1d4cdec3be72e24e785de97a50a1d18f945d0613857e"
+    },
+    {
+      "attempt": "first addon placement",
+      "status": "original fileset guard rejected additional files; no native replay entered",
+      "log_sha256": "8fd2d8e1cab57d6e3ab5bfc43fe89ca9cf60284694d32ceb72686f7d81b6792f"
+    },
+    {
+      "attempt": "full amended replay v2",
+      "status": "interrupted; no completed report or observed exit; no partial result used",
+      "interruption_receipt_sha256": "f2349930fa9ca0c2bd22d45fa9e1d3344e55c8410623b66bd9cd15980630de76"
+    }
+  ],
+  "v3_private_evidence_hashes": {
+    "analysis/amended-validation-v3-started.json": "c7be81e6910de53712ed26b0bec25badc5c52ee549c2773aa63cb28e6160fca0",
+    "analysis/amended-validation-v3-finished.json": "b5d99220d66592f5a9d00b9fc6b56663d78689aba565ba55f70df3c74d675c5e",
+    "analysis/independent-native-validation-observations-v3.log": "0d000549fe6c5b80d239ef670027e6ec0118510d12bcf23441b427729a9512de"
+  },
+  "limitations": [
+    "Outside-alias restoration is covered by separate authored fixtures; public component hashes alone do not prove alias identity",
+    "The post-run amendment is not an original prospective validator pass.",
+    "The native oracle scope is bounded to direct tool/grader bodies and the declared mutable caller graph.",
+    "Private attempt logs are retained locally by these identities; local paths are not included here."
+  ]
+}
