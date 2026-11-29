@@ -13,7 +13,7 @@ Audited on 29 November 2026 against UI-SPEC.md. The review uses the parent's nat
 | Spacing | 3/4 | The inspection grid wraps without document overflow; the sixteen-case witness selector takes substantial vertical space before its working controls. |
 | Experience design | 3/4 | Native selection, subset inspection, recovery, playback, source, script-bound reduced motion and JSON download work; explicit manual/timing gaps remain. |
 
-Overall: **19/24**. This score is a design audit, not a complete accessibility or hosted-performance certification. The targeted caption check passed; publication remains held for the parent's source-scope review and delivery checks. No known task-blocking defect remains in the checked flows.
+Overall: **19/24**. This score is a design audit, not a complete accessibility or hosted-performance certification. The targeted local caption check passed; the reviewed public deployment and all hosted file bytes are verified. Native hosted smoke and the first official performance measurement remain pending the owner's Mac unlock. No known task-blocking defect remains in the checked local flows.
 
 ## Priority findings
 
@@ -39,4 +39,4 @@ Overall: **19/24**. This score is a design audit, not a complete accessibility o
 
 The review applies current UI guidance, its six-pillar visual audit and slop check, pinned standalone Unslop, Clean Slop, Humanizer and UI Skills 0.2.4 accessibility/motion guidance obtained through npx. These are design references, not evidence of human-only authorship. The footer visibly credits Codex assistance; third-party notices retain font and design-guidance attribution.
 
-Files reviewed include `UI-SPEC.md`, `template.html`, `style.css`, `app.js`, `build.py`, the provenance/projection/markup checks, `editor.html`, asset notices and generated main/404 output. Native evidence remains private and records real application/frame states; the QA helper, fault controls and authored temporary binding fixtures are separate from research data. All 24 frozen scientific files remain unchanged. Exact-head CI, public hosted-byte verification and official performance evidence have not yet been obtained for this application.
+Files reviewed include `UI-SPEC.md`, `template.html`, `style.css`, `app.js`, `build.py`, the provenance/projection/markup checks, `editor.html`, asset notices and generated main/404 output. Native evidence remains private and records real local application/frame states; the QA helper, fault controls and authored temporary binding fixtures are separate from research data. All 24 frozen scientific files remain unchanged. Exact-head CI, the actual artifact and every hosted runtime body are verified; native hosted smoke and official performance are still pending. The subsequent delivery edits documentation only, preserving the reviewed runtime and every stated manual gap.

@@ -2,9 +2,11 @@
 
 Verdict Scope inspects the boundary of a saved agent-benchmark verdict. It combines an offline audit of the native τ-bench grader with a small application for inspecting which recorded writes reconstruct an episode’s terminal state.
 
+[Open the saved-case inspector](https://harsh23kashyap.github.io/verdict-scope/).
+
 The native census and complete amended independent replay have finished. The receipt preserved its caller and matched the fresh-native first verdict on all 330 saved episodes. Fresh clones and complete restoration provided the same isolation behavior. Exact write minimization tied reverse greedy across the sixteen fixed inspections. [Findings](FINDINGS.md) retains the strongest-control ties and the bounded state/output contract.
 
-The original frozen independent checker failed on a native score type. A separate, explicitly post-run one-predicate correction then passed the full fresh native replay; [AMENDMENTS.md](AMENDMENTS.md) and the [completed attestation](results/validation-amendment-attestation.json) preserve that distinction and the prior interrupted attempt. All 24 original scientific files remain unchanged. The actual-data application, recorded native browser checks and targeted caption repair are documented in [QUALITY.md](QUALITY.md), including unresolved contrast nodes and manual gaps. Publication and hosted performance evidence remain pending; no public website is claimed yet.
+The original frozen independent checker failed on a native score type. A separate, explicitly post-run one-predicate correction then passed the full fresh native replay; [AMENDMENTS.md](AMENDMENTS.md) and the [completed attestation](results/validation-amendment-attestation.json) preserve that distinction and the prior interrupted attempt. All 24 original scientific files remain unchanged. [QUALITY.md](QUALITY.md) records local native browser checks, the targeted caption repair, public CI and every hosted file's equality to the actual artifact, including unresolved contrast nodes and manual gaps. Native hosted interaction and the first official performance measurement remain pending the owner's Mac unlock; the full delivery is still in progress.
 
 ## The research question
 

@@ -1,6 +1,6 @@
 # Quality and delivery record
 
-Recorded on 29 November 2026 UTC. The scientific run, full amended native validation and recorded native application checks are complete. The targeted reduced-motion caption recheck passed with explicit script identity. Public-file approval, GitHub/Pages delivery and official hosted performance measurements remain separate gates; no hosted performance result is claimed yet.
+Recorded on 29 November 2026 UTC. The scientific run, full amended native validation and recorded local native application checks are complete. The targeted reduced-motion caption recheck passed with explicit script identity. The reviewed public repository, Pages deployment and exact hosted-file proof are recorded below. Native hosted interaction and the first official performance measurement remain pending the owner's Mac unlock; the full package is not marked complete.
 
 ## Scientific provenance and original failure
 
@@ -75,4 +75,10 @@ The version-bound 768px/200% recheck also records the current script, working ca
 
 The public source candidate contains the original scientific package, reports, explicit amendment, own application, licensed native notice and self-hosted font records. Papers, private QA/contacts/correspondence, owner application material and unselected native mirrors remain excluded. The Git font attributes preserve original source/license bytes across checkout; an initial line-ending normalization warning was corrected before publication.
 
-Public repository creation, exact-head CI/Pages, actual artifact checks, every hosted runtime body and first official mobile/desktop PageSpeed measurements remain pending the parent's explicit scope review. No public website, performance score, complete accessibility certification, professor endorsement or outreach send is claimed yet.
+The parent approved the exact 74-file source package and reviewed history at commit `23bdec2a61218592222ecc2e8590391d3a0cc8e9`. The [public repository](https://github.com/Harsh23Kashyap/verdict-scope) was created under that approval and pushed normally by HTTPS with the local GitHub noreply identity. The first [CI/Pages run, 46279580430](https://github.com/Harsh23Kashyap/verdict-scope/actions/runs/46279580430), passed its build and deployment jobs. There was no first-run CI failure to discard.
+
+CI acquires the licensed source at exact identities, runs authored fixtures, reconstructs source inputs, recounts saved records and verifies every application projection. It builds from the already completed local native report. **It does not repeat or claim the roughly four-hour full native replay in CI.** The original report, checker failure and explicit amendment remain committed and hash-bound.
+
+The actual downloaded Pages artifact is `15317407367`. Its ZIP SHA256 is `dbf36a1837dfd01384aa99dcfe8cc0c2c3f78eccc2e1bd8c0040aac3b55a4870`, matching GitHub's recorded digest. All 16 runtime files, 2,223,861 bytes, matched the local native-reviewed build exactly. At 15:41:16 UTC, all 16 hosted file bodies returned 200 and matched that artifact. The canonical root returned the expected 200 body; an actual missing route returned the expected custom 404 body. The [live application](https://harsh23kashyap.github.io/verdict-scope/) serves the runtime identities above.
+
+The Mac locked again before the native hosted smoke test and first official mobile/desktop PageSpeed measurement. Those two checks remain pending and are not inferred from local browser checks or HTTP equality. No performance score, complete accessibility certification, professor endorsement or outreach send is claimed. A subsequent documentation-only delivery preserves these exact runtime bytes while recording the pending gates.
