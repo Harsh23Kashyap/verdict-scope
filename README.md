@@ -4,7 +4,7 @@ Verdict Scope inspects the boundary of a saved agent-benchmark verdict. It combi
 
 The native census and complete amended independent replay have finished. The receipt preserved its caller and matched the fresh-native first verdict on all 330 saved episodes. Fresh clones and complete restoration provided the same isolation behavior. Exact write minimization tied reverse greedy across the sixteen fixed inspections. [Findings](FINDINGS.md) retains the strongest-control ties and the bounded state/output contract.
 
-The original frozen independent checker failed on a native score type. A separate, explicitly post-run one-predicate correction then passed the full fresh native replay; [AMENDMENTS.md](AMENDMENTS.md) and the [completed attestation](results/validation-amendment-attestation.json) preserve that distinction and the prior interrupted attempt. All 24 original scientific files remain unchanged. The actual-data application is built and checked locally. Native browser QA, publication and hosted performance evidence remain pending; no public website is claimed yet.
+The original frozen independent checker failed on a native score type. A separate, explicitly post-run one-predicate correction then passed the full fresh native replay; [AMENDMENTS.md](AMENDMENTS.md) and the [completed attestation](results/validation-amendment-attestation.json) preserve that distinction and the prior interrupted attempt. All 24 original scientific files remain unchanged. The actual-data application, recorded native browser checks and targeted caption repair are documented in [QUALITY.md](QUALITY.md), including unresolved contrast nodes and manual gaps. Publication and hosted performance evidence remain pending; no public website is claimed yet.
 
 ## The research question
 
@@ -49,7 +49,7 @@ The full native check can take hours. The CI job acquires the licensed source, r
 
 The episode desk exposes all four grading arms and three consecutive calls, caller-value hashes, graph-preservation observations, native errors and receipt identity fields. Search, domain and historical-agent filters, paging and the changed-verdict queue use the same saved census. The write desk exposes every fixed case, full/greedy/exact alternatives, custom write toggles and all subset results. The browser replays saved evidence and runs no agent, native tool or model.
 
-The interface uses plain HTML, CSS, JavaScript, self-hosted fonts and authored finite SVG motion. Source/edit utilities, themes and enlarged text remain available. After building, a separate checker compares every displayed grade, hash, receipt, queue flag and subset/error record directly with its source. It checked 3,960 episode grades and all 184 subsets. Native interaction, responsive, accessibility and hosted performance evidence remain separate, with incomplete checks and untested coverage stated explicitly.
+The interface uses plain HTML, CSS, JavaScript, self-hosted fonts and authored finite SVG motion. Source/edit utilities, themes and enlarged text remain available. After building, a separate checker compares every displayed grade, hash, receipt, queue flag and subset/error record directly with its source. It checked 3,960 episode grades and all 184 subsets. Native interaction/layout/axe checks are recorded separately from the pending hosted performance evidence, with incomplete checks and untested coverage stated explicitly.
 
 ```sh
 PYTHONHASHSEED=0 .venv/bin/python website/build.py

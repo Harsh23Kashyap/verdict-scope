@@ -307,8 +307,9 @@
       return;
     }
     renderGrade();
-    get("motion-status").textContent =
-      "Select a call or replay the saved sequence";
+    get("motion-status").textContent = motionReduced()
+      ? "Reduced motion: choose a saved call directly. Automatic playback is disabled."
+      : "Select a call or replay the saved sequence";
     get("grade-matrix").innerHTML =
       `<div class="table-scroll" role="region" tabindex="0" aria-label="All four methods and their three grading calls"><table><thead><tr><th scope="col">Grading method</th><th scope="col">Call 1</th><th scope="col">Call 2</th><th scope="col">Call 3</th></tr></thead><tbody>${Object.keys(
         names,

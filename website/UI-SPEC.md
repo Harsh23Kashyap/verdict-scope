@@ -1,6 +1,6 @@
 # Verdict Scope interface contract
 
-The user authorized a distinct, expressive research application with actual results, useful demonstrations, finite animation and complete responsive/accessibility checks. Routine design choices are assumed. The direction was drafted before native-suite result inspection. Current delivery status: the producer completed, the original strict validator failed, and the full native replay under the explicitly post-run amendment passed on 29 November. The real-data build and source-to-browser projection check pass. Native browser QA and publication remain pending; the original failure stays visible.
+The user authorized a distinct, expressive research application with actual results, useful demonstrations, finite animation and complete responsive/accessibility checks. Routine design choices are assumed. The direction was drafted before native-suite result inspection. Current delivery status: the producer completed, the original strict validator failed, and the full native replay under the explicitly post-run amendment passed on 29 November. The real-data build, projection and recorded native checks pass with the manual gaps in QUALITY.md. Publication and hosted performance remain pending; the original failure stays visible.
 
 ## Direction
 
