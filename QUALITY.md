@@ -1,6 +1,6 @@
 # Quality and delivery record
 
-Recorded on 29 November 2026 UTC. The scientific run, full amended native validation and recorded local native application checks are complete. The targeted reduced-motion caption recheck passed with explicit script identity. The reviewed public repository, Pages deployment and exact hosted-file proof are recorded below. Native hosted interaction and the first official performance measurement remain pending the owner's Mac unlock; the full package is not marked complete.
+Recorded on 29 November 2026 UTC. The scientific run, full amended native validation and recorded local native application checks are complete. The targeted reduced-motion caption recheck passed with explicit script identity. The reviewed public repository, Pages deployment and exact hosted-file proof are recorded below. Native hosted interaction and the first official mobile/desktop performance report were completed on 30 November 2026; the dated results follow below.
 
 ## Scientific provenance and original failure
 
@@ -82,3 +82,11 @@ CI acquires the licensed source at exact identities, runs authored fixtures, rec
 The actual downloaded Pages artifact is `15317407367`. Its ZIP SHA256 is `dbf36a1837dfd01384aa99dcfe8cc0c2c3f78eccc2e1bd8c0040aac3b55a4870`, matching GitHub's recorded digest. All 16 runtime files, 2,223,861 bytes, matched the local native-reviewed build exactly. At 15:41:16 UTC, all 16 hosted file bodies returned 200 and matched that artifact. The canonical root returned the expected 200 body; an actual missing route returned the expected custom 404 body. The [live application](https://harsh23kashyap.github.io/verdict-scope/) serves the runtime identities above.
 
 The Mac locked again before the native hosted smoke test and first official mobile/desktop PageSpeed measurement. Those two checks remain pending and are not inferred from local browser checks or HTTP equality. No performance score, complete accessibility certification, professor endorsement or outreach send is claimed. A subsequent documentation-only delivery preserves these exact runtime bytes while recording the pending gates.
+
+## Hosted completion — 30 November 2026
+
+Native Chrome Guest loaded all 330 saved episodes from the published site. In the inspected GPT-4o airline task, native Call 2 changed the displayed reward to 1; selecting the receipt adapter reset the frame to its first call with reward 0 and a preserved caller. The write desk switched from the full 3/3 writes with two retained native errors to the exact 1/3 witness. The changed-verdict filter returned Episodes 1–10 of 129. Initial offscreen clicks that only focused controls were excluded; subsequent activated states were saved separately. These are hosted smoke checks, in addition to the broader local interaction audit.
+
+The first official [PageSpeed report](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-verdict-scope/6yhtm3vf77tz7x9hsuu1qi) was captured on 30 November at 11:14 IST with Lighthouse 13.6.0. Mobile and desktop each score 100 for performance, automated accessibility, best practices and SEO. Mobile calculator values: FCP/LCP 957 ms, TBT 0 ms, CLS 0, Speed Index 2394 ms. Desktop: FCP/LCP 287 ms, TBT 0 ms, CLS 0, Speed Index 488 ms. These are one dated lab report, with no CrUX field data or repeat-run distribution; no repeat was selected for a higher score. A desktop-tab navigation initially retained the mobile accessibility tree, so only the later explicitly selected Desktop state was accepted and saved.
+
+The original 29 November pending-gate entry above is historical. The native hosted and first-performance gates are now satisfied. The scientific limitations, incomplete contrast checks and unperformed manual activities remain unchanged; an automated accessibility score is not a spoken-screen-reader pass. This update changes documentation only.
