@@ -60,4 +60,4 @@ PYTHONHASHSEED=0 .venv/bin/python website/build.py
 node website/check_loader.cjs
 ```
 
-Own code is MIT. Native source/data and font notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Harsh Kashyap built the study and application with Codex assistance. This is an independent project, not an endorsement or affiliation with the original authors.
+Own code is MIT. Native source/data and font notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Harsh Kashyap built the study and application. This is an independent project, not an endorsement or affiliation with the original authors.
