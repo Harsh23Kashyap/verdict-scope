@@ -24,6 +24,9 @@ The pre-score scientific commit is `190ad2e5680f8230fedf162d61b41e2a304806bc`; `
 
 Python 3.11.14 and the exact dependencies in `requirements.lock` are required for native reproduction. Set `PYTHONHASHSEED=0`. The acquisition script verifies every declared native file against its SHA-256, Git blob identity and size; it does not install or invoke a model provider.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
