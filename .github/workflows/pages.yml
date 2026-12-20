@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: study-validation-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
